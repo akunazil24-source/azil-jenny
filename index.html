@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Azil & Jenny</title>
+<meta name="claude:search" content="Website cerita cinta pasangan Azil dan Jenny dalam bahasa Indonesia. Berisi hitungan hari bersama sejak 25 November 2023, perjalanan hubungan sampai rencana pernikahan, galeri foto, dan pesan yang bisa dibuka. Latar gelap romantis dengan bambu bergoyang, kunang-kunang, dan kelopak bunga yang jatuh pelan. Tampilannya hangat dengan dua lingkaran warna yang saling bertumpuk. Mirip halaman anniversary atau love story pasangan.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f3fb; --surface:#ffffff; --ink:#26213f; --muted:#625b80; --line:#ddd6ee;
+  --azil:#1b8a8f; --jenny:#d8456f; --mix:#6b3fa0;
+  --head:"Bricolage Grotesque","Trebuchet MS",sans-serif; --body:"Lora",Georgia,serif;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#18142b;--surface:#221d3a;--ink:#f1edfb;--muted:#b4acd0;--line:#383157;--azil:#4fd0d4;--jenny:#ff7aa2;--mix:#b79cf0}
+}
+:root[data-theme="dark"]{--bg:#18142b;--surface:#221d3a;--ink:#f1edfb;--muted:#b4acd0;--line:#383157;--azil:#4fd0d4;--jenny:#ff7aa2;--mix:#b79cf0}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{--bg:#0f0b1e;--surface:rgba(30,24,52,.72);--ink:#f3eefc;--muted:#b9afd6;--line:#3a3158;--azil:#4fd0d4;--jenny:#ff7aa2;--mix:#b79cf0;color-scheme:dark;margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.7 var(--body)}
+h1,h2,h3{font-family:var(--head);line-height:1.1;margin:0}
+main{max-width:960px;margin:0 auto;padding:0 20px}
+section{padding:64px 0;border-top:1px solid var(--line)}
+section:first-child{border-top:0}
+h2{font-size:clamp(1.8rem,5vw,2.6rem);margin-bottom:12px}
+.lead{color:var(--muted);max-width:56ch;margin:0 0 32px}
+
+/* hero */
+.hero{padding:56px 0 48px;text-align:center}
+.venn{position:relative;width:min(100%,520px);aspect-ratio:1.6/1;margin:0 auto 28px}
+.circle{position:absolute;top:0;width:62.5%;aspect-ratio:1;border-radius:50%;mix-blend-mode:screen;display:flex;align-items:center}
+.circle.a{left:0;background:var(--azil);justify-content:flex-start;padding-left:9%;opacity:.88}
+.circle.j{right:0;background:var(--jenny);justify-content:flex-end;padding-right:9%;opacity:.88}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .circle{mix-blend-mode:screen;opacity:.75}}
+:root[data-theme="dark"] .circle{mix-blend-mode:screen;opacity:.75}
+.circle span{font:800 clamp(1.6rem,6.2vw,2.8rem)/1 var(--head);color:#fff;letter-spacing:-.02em}
+.kita{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font:700 clamp(.8rem,2.6vw,1.1rem) var(--head);color:#fff;pointer-events:none;text-shadow:0 1px 6px rgba(0,0,0,.35)}
+.hero p{font-size:1.2rem;color:var(--muted);max-width:44ch;margin:0 auto}
+
+/* counter */
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:28px}
+.count div{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 8px;text-align:center}
+.count b{display:block;font:800 clamp(1.5rem,6vw,2.4rem)/1 var(--head);color:var(--mix)}
+.count small{color:var(--muted);font-size:.9rem}
+
+/* timeline */
+.tl{list-style:none;margin:0;padding:0 0 0 22px;border-left:3px solid var(--line)}
+.tl li{position:relative;padding:0 0 30px 18px}
+.tl li::before{content:"";position:absolute;left:-31px;top:7px;width:15px;height:15px;border-radius:50%;background:var(--mix);border:3px solid var(--bg)}
+.tl li:nth-child(odd)::before{background:var(--azil)}
+.tl li:nth-child(even)::before{background:var(--jenny)}
+.tl time{font:700 .95rem var(--head);color:var(--muted)}
+.tl h3{font-size:1.3rem;margin:2px 0 4px}
+.tl p{margin:0;max-width:56ch}
+
+/* favourites */
+.fav{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:640px){.fav{grid-template-columns:1fr}.count{gap:8px}}
+.fav article{padding:22px;border-radius:6px 28px 6px 28px;background:var(--surface);border:2px solid var(--line)}
+.fav .az{border-color:var(--azil)}.fav .je{border-color:var(--jenny)}
+.fav h3{font-size:1.4rem;margin-bottom:8px}
+.fav .az h3{color:var(--azil)}.fav .je h3{color:var(--jenny)}
+.fav ul{margin:0;padding-left:1.1em}
+
+/* note */
+.note{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:28px;text-align:center}
+button{font:700 1rem var(--head);background:var(--mix);color:#fff;border:0;border-radius:999px;padding:12px 24px;cursor:pointer}
+button:hover{filter:brightness(1.1)}
+button:focus-visible{outline:3px solid var(--jenny);outline-offset:3px}
+#msg{margin:20px auto 0;max-width:46ch;font-style:italic;font-size:1.15rem}
+#msg[hidden]{display:none}
+footer{text-align:center;color:var(--muted);padding:32px 20px 48px;font-size:.9rem}
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:-1;display:block;pointer-events:none}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media(max-width:640px){.gal{grid-template-columns:repeat(2,1fr)}}
+.slot{position:relative;aspect-ratio:3/4;border:2px dashed var(--line);border-radius:6px 28px 6px 28px;overflow:hidden;display:grid;place-items:center;cursor:pointer;background:var(--surface);color:var(--muted);font:700 2rem var(--head)}
+.slot input{position:absolute;width:1px;height:1px;opacity:0}
+.slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.slot.on{border-style:solid;border-color:var(--mix)}
+.slot.on span{display:none}
+.slot:focus-within{outline:3px solid var(--jenny);outline-offset:3px}
+</style>
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<main>
+  <section class="hero">
+    <div class="venn" role="img" aria-label="Dua lingkaran, Azil dan Jenny, saling bertumpuk">
+      <div class="circle a"><span>Azil</span></div>
+      <div class="circle j"><span>Jenny</span></div>
+      <div class="kita">kita</div>
+    </div>
+    <p>Dua orang, satu cerita. Ini rumah kecil untuk semua hal yang kami kumpulkan bersama.</p>
+    <div class="count" aria-live="polite">
+      <div><b id="y">0</b><small>tahun</small></div>
+      <div><b id="m">0</b><small>bulan</small></div>
+      <div><b id="d">0</b><small>hari</small></div>
+      <div><b id="t">0</b><small>total hari</small></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Perjalanan kami</h2>
+    <p class="lead">Dari jarak, perpisahan, sampai memilih kembali dan melangkah ke pernikahan.</p>
+    <ol class="tl">
+      <li><time>25 November 2023</time><h3>Resmi jadian</h3><p>Hubungan dimulai dengan jarak yang memisahkan. Setiap hari dijalani lewat telepon dan pesan.</p></li>
+      <li><time>Awal perjalanan</time><h3>Sempat putus</h3><p>Jarak membuat semuanya terasa berat, dan kami memutuskan berpisah untuk sementara.</p></li>
+      <li><time>Sekitar 8 bulan kemudian</time><h3>Kembali lagi</h3><p>Setelah waktu berlalu, kami sadar masih saling mencari. Kami memilih kembali, dan bertahan sampai sekarang.</p></li>
+      <li><time>7 Mei 2026</time><h3>Menuju pernikahan</h3><p>Insyaallah, hari ketika dua cerita menjadi satu rumah.</p></li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Yang kami pegang</h2>
+    <p class="lead">Dua hal yang kami bawa dari perjalanan ini.</p>
+    <div class="fav">
+      <article class="az"><h3>Saat berjauhan</h3><ul><li>Percaya tanpa harus selalu bertemu</li><li>Kabar kecil setiap hari</li></ul></article>
+      <article class="je"><h3>Saat kembali</h3><ul><li>Memilih satu sama lain, dengan lebih yakin</li><li>Berjalan bersama menuju hari baik</li></ul></article>
+    </div>
+  </section>
+
+  <section>
+    <h2>Galeri kami</h2>
+    <p class="lead">Ketuk kotak untuk menambah foto dari HP. Foto yang ditambah lewat sini hanya tersimpan di perangkat ini.</p>
+    <div class="gal" id="gal"></div>
+  </section>
+
+  <section>
+    <h2>Pesan untuk kamu</h2>
+    <div class="note">
+      <button id="open" aria-expanded="false" aria-controls="msg">Buka pesan</button>
+      <p id="msg" hidden></p>
+    </div>
+  </section>
+</main>
+<footer>Dibuat dengan sayang untuk Azil &amp; Jenny</footer>
+
+<script>
+// Tanggal jadian: 25 November 2023 (bulan di JavaScript mulai dari 0, jadi 10 = November).
+var START = new Date(2023, 10, 25);
+function tick(){
+  var n = new Date(), y = n.getFullYear()-START.getFullYear(), m = n.getMonth()-START.getMonth(), d = n.getDate()-START.getDate();
+  if(d<0){ m--; d += new Date(n.getFullYear(), n.getMonth(), 0).getDate(); }
+  if(m<0){ y--; m += 12; }
+  document.getElementById('y').textContent = y;
+  document.getElementById('m').textContent = m;
+  document.getElementById('d').textContent = d;
+  document.getElementById('t').textContent = Math.floor((n-START)/864e5).toLocaleString('id-ID');
+}
+tick();
+var notes = [
+  "Terima kasih sudah sabar, sudah lucu, dan sudah jadi rumah paling nyaman.",
+  "Hari biasa terasa spesial kalau ada kamu di sebelahku.",
+  "Apa pun yang terjadi besok, aku mau tetap jalan bareng kamu."
+];
+var i = 0, btn = document.getElementById('open'), msg = document.getElementById('msg');
+btn.addEventListener('click', function(){
+  msg.hidden = false;
+  msg.textContent = notes[i % notes.length];
+  i++;
+  btn.textContent = 'Pesan berikutnya';
+  btn.setAttribute('aria-expanded','true');
+});
+
+// Galeri: foto disimpan di IndexedDB perangkat ini
+var DB=null;
+function openDB(cb){try{var q=indexedDB.open('azil-jenny',1);q.onupgradeneeded=function(){q.result.createObjectStore('p')};q.onsuccess=function(){DB=q.result;cb()};q.onerror=function(){cb()}}catch(e){cb()}}
+function put(k,v){try{DB.transaction('p','readwrite').objectStore('p').put(v,k)}catch(e){}}
+function get(k,cb){try{var q=DB.transaction('p').objectStore('p').get(k);q.onsuccess=function(){cb(q.result)};q.onerror=function(){cb()}}catch(e){cb()}}
+function show(slot,src){var im=slot.querySelector('img');if(!im){im=new Image();slot.appendChild(im)}im.src=src;im.alt='Foto Azil dan Jenny';slot.classList.add('on')}
+function shrink(file,cb){var fr=new FileReader();fr.onload=function(){var im=new Image();im.onload=function(){var s=Math.min(1,1000/Math.max(im.width,im.height)),cv=document.createElement('canvas');cv.width=im.width*s;cv.height=im.height*s;cv.getContext('2d').drawImage(im,0,0,cv.width,cv.height);cb(cv.toDataURL('image/jpeg',.82))};im.src=fr.result};fr.readAsDataURL(file)}
+openDB(function(){for(var n=0;n<6;n++)(function(n){
+  var l=document.createElement('label');l.className='slot';
+  l.innerHTML='<input type="file" accept="image/*"><span>+</span>';
+  document.getElementById('gal').appendChild(l);
+  get(n,function(v){if(v)show(l,v)});
+  l.querySelector('input').addEventListener('change',function(e){var f=e.target.files[0];if(!f)return;shrink(f,function(d){put(n,d);show(l,d)})});
+})(n)});
+
+// Latar hidup: bambu bergoyang, kunang-kunang, kelopak jatuh
+(function(){
+var c=document.getElementById('bg'),x=c.getContext('2d'),w,h,t=0,S=[],F=[],P=[];
+var still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function r(a,b){return a+Math.random()*(b-a)}
+function setup(){
+  var d=Math.min(devicePixelRatio||1,2),i,m;w=innerWidth;h=innerHeight;
+  c.width=w*d;c.height=h*d;x.setTransform(d,0,0,d,0,0);m=w<640;S=[];F=[];P=[];
+  for(i=0;i<(m?8:15);i++)S.push({x:r(-20,w+20),w:r(5,13),z:r(.3,1),p:r(0,6.3),l:r(.55,1)});
+  S.sort(function(a,b){return a.z-b.z});
+  for(i=0;i<(m?18:34);i++)F.push({x:r(0,w),y:r(0,h),vx:r(-.15,.15),vy:r(-.25,-.03),p:r(0,6.3),s:r(1.2,2.6)});
+  for(i=0;i<(m?9:18);i++)P.push({x:r(0,w),y:r(-h,h),v:r(.2,.55),p:r(0,6.3),s:r(5,10),a:r(0,6.3)});
+}
+function off(s,y){var u=(h-y)/h;return Math.sin(t*.5+s.p+u*2.2)*u*u*70*s.z}
+function stalk(s){
+  var top=h*(1-s.l),seg=h*.07,y,o,j,a,L;
+  x.lineCap='round';x.strokeStyle='rgba(16,44,48,'+(.35+s.z*.5)+')';x.lineWidth=s.w*s.z;
+  x.beginPath();x.moveTo(s.x+off(s,h),h+10);
+  for(y=h;y>=top;y-=14)x.lineTo(s.x+off(s,y),y);
+  x.stroke();
+  x.strokeStyle='rgba(79,208,212,'+(.1+s.z*.12)+')';x.lineWidth=s.w*s.z*.35;
+  for(y=h-seg;y>=top;y-=seg){o=s.x+off(s,y);x.beginPath();x.moveTo(o-s.w*s.z*.5,y);x.lineTo(o+s.w*s.z*.5,y);x.stroke()}
+  x.fillStyle='rgba(20,60,62,'+(.3+s.z*.45)+')';
+  for(j=0;j<5;j++){a=-2.5+j*.45+Math.sin(t*.8+s.p+j)*.12;L=48*s.z+20;
+    x.save();x.translate(s.x+off(s,top),top+j*6);x.rotate(a);x.beginPath();x.ellipse(L/2,0,L/2,4*s.z+1.5,0,0,6.283);x.fill();x.restore()}
+}
+function draw(){
+  x.clearRect(0,0,w,h);
+  var g=x.createRadialGradient(w*.82,h*.14,0,w*.82,h*.14,Math.max(w,h)*.5);
+  g.addColorStop(0,'rgba(183,156,240,.32)');g.addColorStop(1,'rgba(183,156,240,0)');
+  x.fillStyle=g;x.fillRect(0,0,w,h);
+  x.fillStyle='rgba(255,236,246,.9)';x.beginPath();x.arc(w*.82,h*.14,Math.min(w,h)*.045+8,0,6.283);x.fill();
+  S.forEach(stalk);
+  F.forEach(function(f){
+    f.x+=f.vx+Math.sin(t+f.p)*.2;f.y+=f.vy;
+    if(f.y<-10){f.y=h+10;f.x=r(0,w)}if(f.x<-10)f.x=w+10;if(f.x>w+10)f.x=-10;
+    var al=.3+.7*(Math.sin(t*1.6+f.p)*.5+.5),R=f.s*6,q=x.createRadialGradient(f.x,f.y,0,f.x,f.y,R);
+    q.addColorStop(0,'rgba(255,214,170,'+al+')');q.addColorStop(1,'rgba(255,214,170,0)');
+    x.fillStyle=q;x.fillRect(f.x-R,f.y-R,R*2,R*2)});
+  P.forEach(function(p){
+    p.y+=p.v;p.x+=Math.sin(t*.7+p.p)*.5;p.a+=.01;
+    if(p.y>h+10){p.y=-10;p.x=r(0,w)}
+    x.save();x.translate(p.x,p.y);x.rotate(p.a);x.fillStyle='rgba(255,122,162,.5)';
+    x.beginPath();x.ellipse(0,0,p.s,p.s*.5,0,0,6.283);x.fill();x.restore()});
+}
+function loop(){t+=.016;draw();requestAnimationFrame(loop)}
+setup();
+addEventListener('resize',function(){setup();if(still)draw()});
+if(still)draw();else loop();
+})();
+</script>
+</body>
+</html>
